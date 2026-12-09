@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.vidpackr/vidpackr",
+  "title": "VidPackr",
+  "description": "Mac video editor your AI agent edits: timeline, captions, sound and export over a local MCP server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vidpackr.xyz",
+  "repository": {
+    "url": "https://github.com/vidpackr/vidpackr",
+    "source": "github"
+  }
+}
